@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Here We Go Journeys | Personalized East African Journeys</title>
+  <meta name="description" content="Here We Go Journeys creates personalized journeys across Kenya, Tanzania, Uganda, Rwanda, and Zanzibar. Experience Africa, your way." />
+
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans, Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       STICKY TRANSPARENT-TO-SOLID NAVIGATION BAR
+       ===================================================================== -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-inner">
+      <!-- Brand Logo -->
+      <a href="#top" class="brand-lockup" aria-label="Here We Go Journeys Home">
+        <img src="images/logo.png" alt="Here We Go Journeys logo" class="brand-logo" />
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Safari Packages</a>
+        <a href="#nairobi-excursions">Nairobi Day Tours</a>
+        <a href="#services">Our Services</a>
+      </nav>
+
+      <!-- Desktop CTA & Mobile Menu Toggle -->
+      <div class="nav-actions">
+        <a href="#custom-trip" class="btn-primary btn-nav-cta">
+          <span>Plan Your Journey</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open Navigation Menu" aria-expanded="false">
+          <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="mobile-menu hidden">
+      <div class="mobile-menu-list">
+        <a href="#about" class="mobile-nav-link">About Us</a>
+        <a href="#destinations" class="mobile-nav-link">Destinations</a>
+        <a href="#packages" class="mobile-nav-link">Safari Packages (26)</a>
+        <a href="#nairobi-excursions" class="mobile-nav-link">Nairobi Day Tours (13)</a>
+        <a href="#services" class="mobile-nav-link">Our Services (20)</a>
+        <a href="#custom-trip" class="mobile-nav-link mobile-cta">Request Custom Package</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       FULL-BLEED EDITORIAL HERO SECTION
+       ===================================================================== -->
+  <section id="top" class="hero">
+    <img 
+      src="images/photo-1516426122078-c23e76319801.avif" 
+      alt="African savannah sunset with acacia trees and wildlife" 
+      class="hero-bg"
+    />
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <span class="hero-badge">Kenya • Tanzania • Uganda • Rwanda • Zanzibar</span>
+
+      <h1 class="hero-title">
+        Experience Africa, <em>Your Way.</em>
+      </h1>
+
+      <p class="hero-subtitle">
+        Here We Go Journeys crafts bespoke wildlife safaris, gorilla trekking expeditions, cultural immersions, and Indian Ocean island escapes tailored to your pace, style, and budget.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#packages" class="btn-primary">Explore 26 Curated Safaris</a>
+        <a href="#custom-trip" class="btn-glass">Tailor Your Custom Itinerary</a>
+      </div>
+
+      <!-- Floating Destination Quick-Filter Bar -->
+      <div class="quick-filter-bar" role="group" aria-label="Quick Destination Filter">
+        <button type="button" onclick="jumpToDestination('Kenya')" class="quick-filter-btn">
+          <span>Kenya</span>
+          <span class="quick-filter-count">(12)</span>
+        </button>
+        <button type="button" onclick="jumpToDestination('Tanzania')" class="quick-filter-btn">
+          <span>Tanzania</span>
+          <span class="quick-filter-count">(7)</span>
+        </button>
+        <button type="button" onclick="jumpToDestination('Zanzibar')" class="quick-filter-btn">
+          <span>Zanzibar</span>
+          <span class="quick-filter-count">(2)</span>
+        </button>
+        <button type="button" onclick="jumpToDestination('Uganda')" class="quick-filter-btn">
+          <span>Uganda</span>
+          <span class="quick-filter-count">(4)</span>
+        </button>
+        <button type="button" onclick="jumpToDestination('Rwanda')" class="quick-filter-btn">
+          <span>Rwanda</span>
+          <span class="quick-filter-count">(1)</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       ABOUT US & BRAND PHILOSOPHY SPLIT SECTION
+       ===================================================================== -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <!-- Overlapping Editorial Image Collage -->
+      <div class="about-media">
+        <div class="about-main-img-wrap">
+          <img 
+            src="images/photo-1547471080-7cc2caa01a7e.avif" 
+            alt="Elephants walking across the East African plains at golden hour" 
+          />
+        </div>
+        <div class="about-floating-card">
+          <img 
+            src="images/photo-1534177616072-ef7dc120449d.avif" 
+            alt="Customized 4x4 Safari Land Cruiser on game drive" 
+          />
+          <div class="about-floating-caption">
+            <p class="script-note">Every journey is personal</p>
+            <p>Customized 4x4 Land Cruisers &amp; expert local driver-guides.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Exact Brand Story Copy from WEBSITE CONTENT.docx -->
+      <div class="about-copy">
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          <span>About Here We Go Journeys</span>
+        </div>
+
+        <h2 class="section-title">
+          Meaningful Journeys Crafted Around <em>Your Spirit of Adventure</em>
+        </h2>
+
+        <p>
+          <strong>Here We Go Journeys</strong> is an East African travel company dedicated to creating personalized journeys across <strong>Kenya, Tanzania, Uganda, Rwanda and Zanzibar</strong>. We offer diverse travel experiences tailored to every traveler, from solo adventurers and families to groups, corporate clients, budget explorers, and luxury seekers. Our services include safari packages, customized tours, beach holidays, cultural experiences, adventure activities, hotel reservations, airport transfers, and transport solutions.
+        </p>
+
+        <p>
+          We believe that Africa should be experienced your way. That is why we design flexible itineraries that reflect your interests, preferences, travel style, and budget. Beyond visiting destinations, we create opportunities to discover Africa’s natural beauty, rich cultures, wildlife, and hidden gems. At Here We Go Journeys, every journey is personal, every experience is meaningful, and every traveler is free to explore Africa their own way.
+        </p>
+
+        <div class="about-stats">
+          <div>
+            <p class="stat-num">5</p>
+            <p class="stat-label">East African Countries</p>
+          </div>
+          <div>
+            <p class="stat-num">26+</p>
+            <p class="stat-label">Signature Safaris &amp; Tours</p>
+          </div>
+          <div>
+            <p class="stat-num">100%</p>
+            <p class="stat-label">Tailored Itineraries</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       DESTINATIONS SHOWCASE (5 COUNTRIES)
+       ===================================================================== -->
+  <section id="destinations" class="section destinations-section">
+    <div class="container">
+      <div class="section-header-split">
+        <div>
+          <span class="eyebrow">Where We Take You</span>
+          <h2 class="section-title">Explore Our East African Destinations</h2>
+        </div>
+        <p class="section-header-desc">
+          Select a destination below to filter our curated multi-day safari packages and island escapes.
+        </p>
+      </div>
+
+      <div class="destinations-grid">
+        <!-- Kenya -->
+        <div onclick="jumpToDestination('Kenya')" class="dest-card" role="button" tabindex="0">
+          <img src="images/photo-1523805009345-7448845a9e53.avif" alt="Masai Mara Kenya" />
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-body">
+            <span class="dest-count">12 Packages</span>
+            <h3 class="dest-name">Kenya</h3>
+            <p class="dest-desc">Masai Mara, Amboseli, Samburu, Lake Nakuru, Tsavo, Lamu &amp; Malindi.</p>
+          </div>
+        </div>
+
+        <!-- Tanzania -->
+        <div onclick="jumpToDestination('Tanzania')" class="dest-card" role="button" tabindex="0">
+          <img src="images/photo-1516426122078-c23e76319801.avif" alt="Serengeti & Ngorongoro Tanzania" />
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-body">
+            <span class="dest-count">7 Packages</span>
+            <h3 class="dest-name">Tanzania</h3>
+            <p class="dest-desc">Serengeti, Ngorongoro Crater, Tarangire, Lake Manyara, Eyasi &amp; Natron.</p>
+          </div>
+        </div>
+
+        <!-- Zanzibar -->
+        <div onclick="jumpToDestination('Zanzibar')" class="dest-card" role="button" tabindex="0">
+          <img src="images/photo-1586861635167-e5223aadc9fe.avif" alt="Zanzibar White Sand Beach" />
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-body">
+            <span class="dest-count">2 Packages</span>
+            <h3 class="dest-name">Zanzibar</h3>
+            <p class="dest-desc">Stone Town heritage, Spice Farms, Prison Island &amp; Nungwi/Kendwa beaches.</p>
+          </div>
+        </div>
+
+        <!-- Uganda -->
+        <div onclick="jumpToDestination('Uganda')" class="dest-card" role="button" tabindex="0">
+          <img src="images/photo-1540573133985-87b6da6d54a9.avif" alt="Bwindi Gorillas & Murchison Falls Uganda" />
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-body">
+            <span class="dest-count">4 Packages</span>
+            <h3 class="dest-name">Uganda</h3>
+            <p class="dest-desc">Bwindi Mountain Gorillas, Kibale Chimps, Queen Elizabeth &amp; Nile Fishing.</p>
+          </div>
+        </div>
+
+        <!-- Rwanda -->
+        <div onclick="jumpToDestination('Rwanda')" class="dest-card" role="button" tabindex="0">
+          <img src="images/photo-1518709268805-4e9042af9f23.avif" alt="Volcanoes National Park Rwanda" />
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-body">
+            <span class="dest-count">1 Package</span>
+            <h3 class="dest-name">Rwanda</h3>
+            <p class="dest-desc">Volcanoes National Park Gorilla &amp; Golden Monkey Trekking + Kigali.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SIGNATURE SAFARI PACKAGES (FILTERABLE CATALOG + FULL ITINERARY MODAL)
+       ===================================================================== -->
+  <section id="packages" class="section">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="eyebrow">Curated Expeditions</span>
+        <h2 class="section-title">Signature Safari &amp; Island Packages</h2>
+        <p>
+          Browse all 26 thoughtfully designed itineraries across East Africa. Click any package to read the complete day-by-day schedule, accommodations, inclusions, and exclusions.
+        </p>
+      </div>
+
+      <!-- Country Filter Pills -->
+      <div id="package-filters" class="filter-bar" role="tablist" aria-label="Filter Safari Packages by Country">
+        <button type="button" data-filter="All" class="filter-btn active">All Packages (26)</button>
+        <button type="button" data-filter="Kenya" class="filter-btn">Kenya (12)</button>
+        <button type="button" data-filter="Tanzania" class="filter-btn">Tanzania (7)</button>
+        <button type="button" data-filter="Zanzibar" class="filter-btn">Zanzibar (2)</button>
+        <button type="button" data-filter="Uganda" class="filter-btn">Uganda (4)</button>
+        <button type="button" data-filter="Rwanda" class="filter-btn">Rwanda (1)</button>
+      </div>
+
+      <!-- Packages Grid (Populated via JS with all 26 full packages) -->
+      <div id="packages-grid" class="packages-grid"></div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       DAY TOURS & UNIQUE EXCURSIONS IN NAIROBI (ALL 13 EXPERIENCES)
+       ===================================================================== -->
+  <section id="nairobi-excursions" class="section nairobi-section">
+    <div class="container">
+      <div class="section-header-split">
+        <div>
+          <span class="eyebrow">Day Tours &amp; Excursions in Nairobi</span>
+          <h2 class="section-title">Unique Activities Within Nairobi</h2>
+          <p class="nairobi-intro">
+            Discover the rhythm, street flavors, vibrant matatu art, coffee heritage, and local hospitality of Kenya’s capital. All excursions include local guidance and minimum 2 pax pricing.
+          </p>
+        </div>
+        <div class="nairobi-note-box">
+          <strong>Minimum Group Size: 2 Pax</strong>
+          <span>Hotel pick-up &amp; drop-off included where specified.</span>
+        </div>
+      </div>
+
+      <!-- 13 Nairobi Excursions Grid -->
+      <div id="nairobi-grid" class="nairobi-grid"></div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       OUR SERVICES (ALL 20 SERVICES)
+       ===================================================================== -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="eyebrow">End-to-End Travel Solutions</span>
+        <h2 class="section-title">Our Comprehensive Services</h2>
+        <p>
+          From seamless airport transfers and private 4x4 car hire to corporate retreats, honeymoons, and international packages—we handle every detail.
+        </p>
+      </div>
+
+      <div id="services-grid" class="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       REQUEST FOR CUSTOMIZED PACKAGES (ALL 9 REQUIRED FIELDS)
+       ===================================================================== -->
+  <section id="custom-trip" class="section custom-section">
+    <div class="container">
+      <div class="form-card">
+        <!-- Form Header Banner -->
+        <div class="form-header">
+          <span class="script-tag">Explore Africa Your Way</span>
+          <h2>Request for Customized Packages</h2>
+          <p>
+            Tell us about your dream safari, preferred dates, group size, and travel style. Our East African specialists will craft a personalized itinerary and quote tailored exclusively to you.
+          </p>
+        </div>
+
+        <!-- Form Body -->
+        <form id="custom-package-form" class="form-body">
+          <div class="form-row-2">
+            <!-- 1. Full Name -->
+            <div>
+              <label for="fullName" class="form-label">
+                Full Name <span class="req-star">*</span>
+              </label>
+              <input type="text" id="fullName" name="fullName" required placeholder="e.g., Sarah Jenkins" class="form-input" />
+            </div>
+
+            <!-- 2. Reliable Contact Method -->
+            <div>
+              <label for="contactMethod" class="form-label">
+                Reliable Contact Method (Email, WhatsApp, or Phone) <span class="req-star">*</span>
+              </label>
+              <input type="text" id="contactMethod" name="contactMethod" required placeholder="e.g., sarah@email.com or +254 700 000 000" class="form-input" />
+            </div>
+          </div>
+
+          <!-- 3. Destination or Request for Destination Suggestions -->
+          <div>
+            <label class="form-label">
+              Destination(s) or Request for Destination Suggestions <span class="req-star">*</span>
+            </label>
+            <div class="dest-checkbox-grid">
+              <label class="dest-check-label">
+                <input type="checkbox" name="destinations" value="Kenya" />
+                <span>Kenya</span>
+              </label>
+              <label class="dest-check-label">
+                <input type="checkbox" name="destinations" value="Tanzania" />
+                <span>Tanzania</span>
+              </label>
+              <label class="dest-check-label">
+                <input type="checkbox" name="destinations" value="Uganda" />
+                <span>Uganda</span>
+              </label>
+              <label class="dest-check-label">
+                <input type="checkbox" name="destinations" value="Rwanda" />
+                <span>Rwanda</span>
+              </label>
+              <label class="dest-check-label">
+                <input type="checkbox" name="destinations" value="Zanzibar" />
+                <span>Zanzibar</span>
+              </label>
+              <label class="dest-check-label suggest-pill">
+                <input type="checkbox" name="destinations" value="Suggest a Destination" />
+                <span>Suggest for me</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <!-- 4. Preferred Dates or Approximate Travel Period -->
+            <div>
+              <label for="travelDates" class="form-label">
+                Preferred Dates or Approximate Travel Period <span class="req-star">*</span>
+              </label>
+              <input type="text" id="travelDates" name="travelDates" required placeholder="e.g., July 15 – July 24, 2026 or August (Great Migration)" class="form-input" />
+            </div>
+
+            <!-- 5. Number of Travelers and Children's Ages -->
+            <div>
+              <label for="travelers" class="form-label">
+                Number of Travelers &amp; Children's Ages <span class="req-star">*</span>
+              </label>
+              <input type="text" id="travelers" name="travelers" required placeholder="e.g., 2 Adults, 2 Children (Ages 7 & 11)" class="form-input" />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <!-- 6. Requested Tour or Package Type -->
+            <div>
+              <label for="packageType" class="form-label">
+                Requested Tour or Package Type
+              </label>
+              <input type="text" id="packageType" name="packageType" placeholder="e.g., 3 Days Mara Wildheart Escape, Honeymoon, Gorilla Trekking..." class="form-input" />
+            </div>
+
+            <!-- 7. Estimated Budget and Currency (or Undecided) -->
+            <div>
+              <label for="budgetAmount" class="form-label">
+                Estimated Budget &amp; Currency
+              </label>
+              <div class="budget-group">
+                <select id="currency" name="currency" aria-label="Currency or Undecided" class="form-select">
+                  <option value="USD">USD ($)</option>
+                  <option value="KES">KES (KSh)</option>
+                  <option value="EUR">EUR (€)</option>
+                  <option value="GBP">GBP (£)</option>
+                  <option value="Undecided">Undecided</option>
+                </select>
+                <input type="text" id="budgetAmount" name="budgetAmount" placeholder="e.g., 3,500 per person or Undecided" class="form-input" />
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. Accommodation and Transport Preferences -->
+          <div>
+            <label for="preferences" class="form-label">
+              Accommodation &amp; Transport Preferences
+            </label>
+            <input type="text" id="preferences" name="preferences" placeholder="e.g., Luxury Tented Camps / Lodges, Mid-range, Budget, 4x4 Safari Land Cruiser, Fly-in Safari, SGR Train" class="form-input" />
+          </div>
+
+          <!-- 9. Important Activities and Special Requirements -->
+          <div>
+            <label for="specialRequirements" class="form-label">
+              Important Activities &amp; Special Requirements
+            </label>
+            <textarea id="specialRequirements" name="specialRequirements" rows="3" placeholder="Tell us about must-do activities (Hot-air balloon, Gorilla trekking, Maasai village, Spice tour, Nairobi street food) and any dietary, mobility, or celebration notes..." class="form-textarea"></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="form-submit-row">
+            <p class="form-note">No obligation. Our safari planners respond promptly with tailored options.</p>
+            <button type="submit" class="btn-primary">Submit Custom Journey Request</button>
+          </div>
+        </form>
+
+        <!-- Submission Confirmation Banner (Hidden initially) -->
+        <div id="form-confirmation" class="confirmation-panel hidden">
+          <div class="confirmation-inner">
+            <div class="confirm-check-circle">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div class="confirm-content">
+              <h3>Asante! Your Custom Journey Request is Ready</h3>
+              <p style="font-size: 0.9rem; color: rgba(30,25,21,0.82);">
+                We have compiled your safari preferences below and opened WhatsApp with your request ready to send to our travel desk. Just press send in WhatsApp. If it did not open, tap the green button below.
+              </p>
+              <pre id="submission-summary" class="summary-pre"></pre>
+              <div class="confirm-actions">
+                <a id="whatsapp-send-btn" href="https://wa.me/254748035242" target="_blank" rel="noopener" class="btn-whatsapp">Send via WhatsApp</a>
+                <button type="button" onclick="copyInquirySummary()" class="btn-dark-pill">Copy Inquiry Details</button>
+                <button type="button" onclick="resetCustomForm()" class="btn-outline-pill">Edit or Submit Another Request</button>
+              </div>
+              <p id="copy-toast" class="copy-toast hidden">Copied to clipboard!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       EDITORIAL FOOTER
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div>
+          <div class="brand-lockup">
+            <img src="images/logo.png" alt="Here We Go Journeys logo" class="brand-logo brand-logo-footer" />
+          </div>
+          <p class="footer-brand-desc">
+            Here We Go Journeys — Creating personalized journeys across Kenya, Tanzania, Uganda, Rwanda, and Zanzibar. Every journey is personal, every experience is meaningful.
+          </p>
+        </div>
+
+        <!-- Destinations -->
+        <div>
+          <h4 class="footer-heading">Destinations</h4>
+          <ul class="footer-links">
+            <li><button type="button" onclick="jumpToDestination('Kenya')">Kenya Safaris &amp; Coast (12)</button></li>
+            <li><button type="button" onclick="jumpToDestination('Tanzania')">Tanzania Northern Circuit (7)</button></li>
+            <li><button type="button" onclick="jumpToDestination('Zanzibar')">Zanzibar Spice Island (2)</button></li>
+            <li><button type="button" onclick="jumpToDestination('Uganda')">Uganda Gorilla &amp; Primate Tours (4)</button></li>
+            <li><button type="button" onclick="jumpToDestination('Rwanda')">Rwanda Primate Safaris (1)</button></li>
+          </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Us &amp; Philosophy</a></li>
+            <li><a href="#packages">All 26 Safari Packages</a></li>
+            <li><a href="#nairobi-excursions">Nairobi Day Tours &amp; Excursions</a></li>
+            <li><a href="#services">Our 20 Travel Services</a></li>
+            <li><a href="#custom-trip">Request Custom Package</a></li>
+          </ul>
+        </div>
+
+        <!-- Travel Promise -->
+        <div>
+          <h4 class="footer-heading">Explore Africa Your Way</h4>
+          <p class="footer-brand-desc" style="margin-top: 0; margin-bottom: 1.15rem;">
+            Solo adventurers, families, corporate groups, budget explorers, and luxury seekers—let us design your East African story.
+          </p>
+          <a href="#custom-trip" class="btn-primary">Start Planning Today</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Here We Go Journeys. All rights reserved.</p>
+        <p>Kenya • Tanzania • Uganda • Rwanda • Zanzibar</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       FULL ITINERARY MODAL (POPULATED WITH COMPLETE DAY-BY-DAY DETAILS)
+       ===================================================================== -->
+  <div id="itinerary-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <!-- Modal Top Header -->
+      <div class="modal-hero">
+        <img id="modal-img" src="" alt="" />
+        <div class="modal-hero-overlay"></div>
+
+        <button type="button" onclick="closeModal()" aria-label="Close Itinerary Modal" class="modal-close-btn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+
+        <div class="modal-hero-text">
+          <div class="modal-badges">
+            <span id="modal-country" class="badge-country"></span>
+            <span id="modal-duration" class="badge-duration"></span>
+            <span id="modal-price" class="pkg-price-tag hidden" style="position: static;"></span>
+          </div>
+          <h3 id="modal-title" class="modal-title"></h3>
+          <p id="modal-subtitle" class="modal-route"></p>
+        </div>
+      </div>
+
+      <!-- Modal Scrollable Content -->
+      <div class="modal-body">
+        <p id="modal-overview" class="modal-overview hidden"></p>
+
+        <div>
+          <h4 class="modal-section-heading">Day-by-Day Itinerary</h4>
+          <div id="modal-days" class="timeline-list"></div>
+        </div>
+
+        <div class="inc-exc-grid">
+          <div class="box-inclusions">
+            <h5 class="box-heading">
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Package Inclusions
+            </h5>
+            <ul id="modal-inclusions" class="bullet-list"></ul>
+          </div>
+
+          <div class="box-exclusions">
+            <h5 class="box-heading">
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+              Package Exclusions
+            </h5>
+            <ul id="modal-exclusions" class="bullet-list"></ul>
+          </div>
+        </div>
+
+        <div id="modal-notes-box" class="box-notes hidden">
+          <h5 class="box-heading">Important Notes</h5>
+          <ul id="modal-notes" class="bullet-list"></ul>
+        </div>
+      </div>
+
+      <!-- Modal Footer CTA -->
+      <div class="modal-footer">
+        <span>Want to adjust dates, lodges, or combine destinations?</span>
+        <button type="button" id="modal-book-btn" class="btn-primary">Inquire / Customize This Safari</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       COMPLETE DATA & APPLICATION LOGIC
+       ===================================================================== -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
